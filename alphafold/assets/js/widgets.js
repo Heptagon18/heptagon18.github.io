@@ -431,10 +431,38 @@ function shuffle(arr) {
     scoreEl.textContent = '';
     card.classList.remove('show');
     card.innerHTML = '';
+    renderHint(current.map(it => it.tag), null);
+  }
+
+
+  /* 底部提示：随题组刷新 */
+  function renderHint(tags, wrong) {
+    const hint = document.getElementById('quizHint');
+    if (!hint) return;
+    const secs = [];
+    tags.forEach(tag => {
+      const s = sectionUrl(tag);
+      if (s && !secs.some(x => x.href === s.href)) secs.push(s);
+    });
+    const links = secs.map(s => '<a href="' + s.href + '">' + s.label + '</a>').join('、');
+    if (wrong && wrong.length) {
+      const seen = [];
+      wrong.forEach(tag => {
+        const s = sectionUrl(tag);
+        if (s && !seen.some(x => x.href === s.href)) seen.push(s);
+      });
+      const w = seen.map(s => '<a href="' + s.href + '">' + s.label + '</a>').join('、');
+      hint.innerHTML = '<b>本组错题涉及：</b>' + w + '<br><span style="color:var(--muted)">点小节名可直接回看；也可以用题头的「查看」链接。</span>';
+    } else if (wrong) {
+      hint.innerHTML = '<b>本组全对。</b>可以换一组检验其他章节，或回到正文补看：' + links + '。';
+    } else {
+      hint.innerHTML = '<b>本组覆盖：</b>' + links + '<br><span style="color:var(--muted)">答完 6 题后点「提交并评分」，错题会自动标注并给出回看入口。</span>';
+    }
   }
 
   if (btnCheck) btnCheck.addEventListener('click', () => {
     let score = 0;
+    const wrong = [];
     box.querySelectorAll('.q').forEach(d => {
       const it = current[+d.dataset.qi];
       const pick = d.querySelector('.opt.pick');
@@ -444,10 +472,12 @@ function shuffle(arr) {
         op.classList.toggle('wrong', !!pick && op === pick && oi !== it.a);
       });
       const ok = pick && +pick.dataset.o === it.a;
+      const sec = sectionUrl(it.tag);
       const go = sec ? ' <a class="fb-go" href="' + sec.href + '">回看本节 →</a>' : '';
       d.querySelector('.fb').innerHTML = (ok ? '<span style="color:#1d8a5a">✔ 正确。</span> '
         : '<span style="color:#b3403f">✘ 正确答案：' + String.fromCharCode(65 + it.a) + '。</span> ') + it.f + go;
       if (ok) score++;
+      else wrong.push(it.tag);
     });
     const pct = Math.round(score / current.length * 100);
     try {
@@ -455,6 +485,7 @@ function shuffle(arr) {
       hist.unshift({ score: score, total: current.length, t: Date.now() });
       localStorage.setItem('af-quiz', JSON.stringify(hist.slice(0, 8)));
     } catch (e) {}
+    renderHint(current.map(it => it.tag), wrong);
     scoreEl.textContent = '得分：' + score + ' / ' + current.length;
     document.getElementById('qProg').style.width = '100%';
     card.classList.add('show');
