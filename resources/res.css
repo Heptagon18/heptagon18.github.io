@@ -144,6 +144,8 @@ footer.site div + div{font-size:11.5px;color:#8a99ad;margin-top:6px}
 }
 
 /* === page extras === */
+.sub p{line-height:1.85}
+.sub .fine{color:var(--muted);font-size:.9em;margin-top:8px}
 .sets.refs{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 .sets.refs .set .s-body{min-width:0}
 .sets.refs .set .s-head{flex-wrap:wrap}
