@@ -159,11 +159,14 @@ footer.site div + div{font-size:11.5px;color:#8a99ad;margin-top:6px}
 .cetses .na{font-size:12px;color:var(--muted);padding:0 8px}
 .cetses .cn{font-style:normal;font-size:11px;color:var(--teal)}
 .cetshare{margin:14px 0 0;font-size:13.5px;color:var(--body)}
+.cetses .pwd{font-size:11px;color:var(--muted);margin:0 4px 0 8px}
+
 .sets.refs .set .s-head{flex-wrap:wrap}
 .sets.refs .set .s-head .p{white-space:normal}
 .sets.refs .set .s-head .d{white-space:normal;text-align:left}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:26px 0 20px;border-bottom:1px solid var(--line);padding-bottom:0}
 .tabs button{font:inherit;font-size:12.5px;letter-spacing:.02em;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:9px 14px;cursor:pointer;display:flex;align-items:center;gap:7px}
+.tabs button{border-radius:0}
 .tabs button:hover{color:var(--ink)}
 .tabs button.on{color:var(--navy);border-bottom-color:var(--blue);font-weight:600}
 .tabs .n{font-family:var(--mono);font-size:10px;color:var(--muted);background:var(--soft);border-radius:20px;padding:1px 7px}
