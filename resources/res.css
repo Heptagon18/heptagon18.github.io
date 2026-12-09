@@ -148,6 +148,17 @@ footer.site div + div{font-size:11.5px;color:#8a99ad;margin-top:6px}
 .sub .fine{color:var(--muted);font-size:.9em;margin-top:8px}
 .sets.refs{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 .sets.refs .set .s-body{min-width:0}
+.cetses{margin:0 0 18px}
+.cetses h3{font-size:15px;color:var(--navy);margin:0 0 6px;font-weight:600}
+.cetses h3 span{font-weight:400;color:var(--muted);font-size:12px;margin-left:8px}
+.cetses .lect{display:flex;align-items:center;gap:10px;padding:7px 10px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.cetses .lect .mon{min-width:64px;color:var(--muted);font-size:13px}
+.cetses .lect .nm{min-width:78px;font-size:13px;color:var(--body)}
+.cetses .lect .acts{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.cetses .sz{font-size:11px;color:var(--muted);margin-right:6px}
+.cetses .na{font-size:12px;color:var(--muted);padding:0 8px}
+.cetses .cn{font-style:normal;font-size:11px;color:var(--teal)}
+.cetshare{margin:14px 0 0;font-size:13.5px;color:var(--body)}
 .sets.refs .set .s-head{flex-wrap:wrap}
 .sets.refs .set .s-head .p{white-space:normal}
 .sets.refs .set .s-head .d{white-space:normal;text-align:left}
