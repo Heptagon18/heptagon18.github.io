@@ -18,8 +18,8 @@
 <div class="meta"><span><b>36</b> 个考次</span><span><b>104</b> 套试卷</span><span><b>2019–2026</b> 年</span></div>
 <p class="cetshare">资料托管在蓝奏云，<b>每次考试一个独立链接与提取码</b>（见各行“第 N 套”旁）。每个 zip 内含该考次全部卷套的试卷、解析与听力。</p>
 </div>
-<div class="tabs"><button class="tab on" data-t="cet4">四级 CET-4</button><button class="tab" data-t="cet6">六级 CET-6</button></div>
-<div class="pane on" id="p-cet4" data-t="cet4"><div class="cetwrap"><div class="cetses"><h3>2026 年 06 月<span>3 套 · 试卷+解析+听力</span></h3>
+<div class="cettabs"><button class="on" data-t="cet4">四级 CET-4</button><button data-t="cet6">六级 CET-6</button></div>
+<div class="cetpane on" id="p-cet4" data-t="cet4"><div class="cetwrap"><div class="cetses"><h3>2026 年 06 月<span>3 套 · 试卷+解析+听力</span></h3>
 <div class="lect"><span class="mon">2026-06</span><span class="pwd">提取码 ax96</span><div class="acts"><a class="act" href="https://heptagon.lanzoum.com/izrMN4izskij" target="_blank" rel="noopener">下载 zip</a><span class="sz">31.9 MB</span></div></div>
 </div>
 <div class="cetses"><h3>2025 年 12 月<span>3 套 · 试卷+解析+听力</span></h3>
@@ -73,7 +73,7 @@
 <div class="cetses"><h3>2019 年 06 月<span>3 套 · 试卷+解析+听力</span></h3>
 <div class="lect"><span class="mon">2019-06</span><span class="pwd">提取码 8spo</span><div class="acts"><a class="act" href="https://heptagon.lanzoum.com/iojCr4izsd0j" target="_blank" rel="noopener">下载 zip</a><span class="sz">27.6 MB</span></div></div>
 </div></div></div>
-<div class="pane" id="p-cet6" data-t="cet6"><div class="cetwrap"><div class="cetses"><h3>2026 年 06 月<span>3 套 · 试卷+解析+听力</span></h3>
+<div class="cetpane" id="p-cet6" data-t="cet6"><div class="cetwrap"><div class="cetses"><h3>2026 年 06 月<span>3 套 · 试卷+解析+听力</span></h3>
 <div class="lect"><span class="mon">2026-06</span><span class="pwd">提取码 9b5k</span><div class="acts"><a class="act" href="https://heptagon.lanzoum.com/i5TRZ4izsugh" target="_blank" rel="noopener">下载 zip</a><span class="sz">30.0 MB</span></div></div>
 </div>
 <div class="cetses"><h3>2025 年 12 月<span>3 套 · 试卷+解析+听力</span></h3>
@@ -134,23 +134,23 @@
 <footer class="site"><div>课程资源站 · heptagon18.github.io/resources/</div>
 </footer>
 </main>
+
 <script>
-document.querySelectorAll('.tabs button').forEach(function(b){
-  b.addEventListener('click',function(){
-    document.querySelectorAll('.tabs button').forEach(function(x){x.classList.remove('on')});
-    document.querySelectorAll('.pane').forEach(function(p){p.classList.remove('on')});
-    b.classList.add('on');
-    var pane=document.getElementById('p-'+b.dataset.t);
-    if(pane) pane.classList.add('on');
-    history.replaceState(null,'','#'+b.dataset.t);
-  });
-});
 (function(){
-  var h=location.hash.replace('#','');
-  var b=h?document.querySelector('.tabs button[data-t="'+h+'"]'):null;
-  if(b) b.click();
+  var btns=document.querySelectorAll('.cettabs button');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');
+      document.querySelectorAll('.cetpane').forEach(function(p){
+        p.classList.toggle('on',p.dataset.t===b.dataset.t);
+      });
+    });
+  });
+  if(location.hash==='#cet6'){var b=document.querySelector('.cettabs button[data-t=cet6]'); if(b) b.click();}
 })();
 </script>
+
 <script>
 var PAGE_DATA = {"help": {"title": "本页使用说明", "html": "<div class=\"dlg-body\">\n<p>本页收纳大学英语四级（CET-4）与六级（CET-6）历年真题，按考次与卷号组织：</p>\n<ul>\n<li><b>考次</b>：每年 6 月、9 月（部分年份补考）、12 月，另有 2020-07、2023-03 等特殊场次。</li>\n<li><b>卷号</b>：同一考次通常 3 套卷，每套包含「试卷 / 解析 / 听力」三件材料。</li>\n<li><b>听力</b>：多套共用一套音频的考次，会在该行注明；未提供音频的考次显示「—」。</li>\n</ul>\n<p class=\"fine\">真题版权归考试机构所有，本站仅作学习参考。</p>\n</div>"}};
 document.querySelectorAll('[data-dlg]').forEach(function(b){
