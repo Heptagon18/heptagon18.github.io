@@ -20,6 +20,13 @@
 .all .nm{font-family:var(--mono);font-size:11px;color:#8a99ad}
 @media (max-width:720px){.all{margin-left:0}}
 .lec .mon b{display:block;color:var(--navy);font-weight:600;font-size:13px}
+
+/* 章标题行：三列，标题不换行 */
+.term{display:grid !important;grid-template-columns:56px minmax(0,1fr) auto;gap:18px;align-items:baseline;margin:26px 0 4px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.term .lbl{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.04em}
+.term .nm{font-family:inherit;font-size:15px;color:var(--navy);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.term .r{font-family:var(--mono);font-size:11px;color:var(--muted);white-space:nowrap}
+@media (max-width:720px){.term{grid-template-columns:44px 1fr !important}.term .r{grid-column:2;margin-top:2px}.term .nm{white-space:normal;overflow:visible}}
 </style>
 </head><body>
 <header class="top"><div class="bar">
@@ -43,7 +50,7 @@
 
 <div class="all"><a class="dl" href="lessons/ma-all-77p.pdf">下载合订本 · 77 页</a><span class="nm">20 课按上课顺序合并，便于打印或通读</span></div>
 
-<div class="term"><span class="lbl">I</span><span class="mon">9.7–9.20</span><span class="nm">第一章 · 实数与数列的极限</span><span class="r">6 课 · 24 页</span></div>
+<div class="term"><span class="lbl">I</span><b class="nm">第一章 · 实数与数列的极限</b><span class="r">9.7–9.20 · 6 课 · 24 页</span></div>
 
 <div class="lec"><div class="mon"><b>01</b><span>9·07</span></div><div class="tt"><b>实数连续性与确界</b><span>3 页</span></div><a class="act" href="lessons/ma-01-2026-09-07.pdf">PDF</a></div>
 <div class="lec"><div class="mon"><b>02</b><span>9·09</span></div><div class="tt"><b>稠密性与极限的定义</b><span>4 页</span></div><a class="act" href="lessons/ma-02-2026-09-09.pdf">PDF</a></div>
@@ -52,7 +59,7 @@
 <div class="lec"><div class="mon"><b>05</b><span>9·18</span></div><div class="tt"><b>子列、Stolz 定理与完备性七条</b><span>5 页</span></div><a class="act" href="lessons/ma-05-2026-09-18.pdf">PDF</a></div>
 <div class="lec"><div class="mon"><b>06</b><span>9·20</span></div><div class="tt"><b>数列递推与函数极限的定义</b><span>5 页</span></div><a class="act" href="lessons/ma-06-2026-09-20.pdf">PDF</a></div>
 
-<div class="term"><span class="lbl">II</span><span class="mon">9.21–10.9</span><span class="nm">第二章 · 函数的极限与连续性</span><span class="r">5 课 · 21 页</span></div>
+<div class="term"><span class="lbl">II</span><b class="nm">第二章 · 函数的极限与连续性</b><span class="r">9.21–10.9 · 5 课 · 21 页</span></div>
 
 <div class="lec"><div class="mon"><b>07</b><span>9·21</span></div><div class="tt"><b>单侧极限、复合极限与极限判别法</b><span>4 页</span></div><a class="act" href="lessons/ma-07-2026-09-21.pdf">PDF</a></div>
 <div class="lec"><div class="mon"><b>08</b><span>9·23</span></div><div class="tt"><b>两个重要极限与无穷小阶</b><span>5 页</span></div><a class="act" href="lessons/ma-08-2026-09-23.pdf">PDF</a></div>
@@ -60,7 +67,7 @@
 <div class="lec"><div class="mon"><b>10</b><span>9·30</span></div><div class="tt"><b>复合函数、初等函数的连续性与闭区间性质</b><span>4 页</span></div><a class="act" href="lessons/ma-10-2026-09-30.pdf">PDF</a></div>
 <div class="lec"><div class="mon"><b>11</b><span>10·09</span></div><div class="tt"><b>闭区间上连续函数的最值与一致连续性</b><span>4 页</span></div><a class="act" href="lessons/ma-11-2026-10-09.pdf">PDF</a></div>
 
-<div class="term"><span class="lbl">III</span><span class="mon">10.12–11.2</span><span class="nm">第三章 · 导数与微分</span><span class="r">9 课 · 32 页</span></div>
+<div class="term"><span class="lbl">III</span><b class="nm">第三章 · 导数与微分</b><span class="r">10.12–11.2 · 9 课 · 32 页</span></div>
 
 <div class="lec"><div class="mon"><b>12</b><span>10·12</span></div><div class="tt"><b>导数与可导性</b><span>4 页</span></div><a class="act" href="lessons/ma-12-2026-10-12.pdf">PDF</a></div>
 <div class="lec"><div class="mon"><b>13</b><span>10·14</span></div><div class="tt"><b>反函数、隐函数与高阶导数</b><span>4 页</span></div><a class="act" href="lessons/ma-13-2026-10-14.pdf">PDF</a></div>
