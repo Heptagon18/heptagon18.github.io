@@ -7,14 +7,15 @@
 <link rel="stylesheet" href="/resources/res.css?v=20261210a"/>
 <style>
 /* 章节起始时间轴 */
-.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 4px;position:relative}
+.tl{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin:22px 0 4px;position:relative}
 .tl:before{content:"";position:absolute;left:2%;right:2%;top:7px;height:1px;background:var(--line)}
 .tl div{position:relative;padding-top:22px}
 .tl div:before{content:"";position:absolute;left:0;top:2px;width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid var(--blue)}
 .tl b{display:block;font-family:var(--mono);font-size:11.5px;color:var(--blue);font-weight:600}
 .tl span{display:block;font-size:12px;color:var(--muted);line-height:1.5;margin-top:2px}
 .tl div:first-child:before{background:var(--blue)}
-@media (max-width:720px){.tl{grid-template-columns:1fr 1fr}.tl:before{display:none}.tl div{padding-top:16px}}
+@media (max-width:1100px){.tl{grid-template-columns:repeat(4,1fr)}.tl:before{display:none}}
+@media (max-width:720px){.tl{grid-template-columns:1fr 1fr}.tl div{padding-top:16px}}
 @media (prefers-color-scheme:dark){.tl div:before{background:#16233a}}
 .all{display:flex;align-items:center;gap:12px;margin:18px 0 0 108px;flex-wrap:wrap}
 .all .nm{font-family:var(--mono);font-size:11px;color:#8a99ad}
@@ -36,17 +37,23 @@
 <main>
 <div class="pagehead">
 <p class="kicker"><a href="/resources/">课程资源站</a> / 数学分析 B1</p>
-<p class="code">中国科学技术大学 · 2026-2027 秋 · 上半学期</p>
+<p class="code">中国科学技术大学 · 2026-2027 秋 · 全学期</p>
 <h1>数学分析 B1</h1>
-<p class="lead">依据课堂手写笔记逐课整理的讲义，共 20 课：按上课日期编号，内容与原笔记一致，并按课本结构归入三章。每课一册、独立成篇，不设目录。</p>
-<div class="meta"><span><b>20</b> 课讲义</span><span><b>77</b> 页</span><span><b>3</b> 章</span><span><b>9.7–11.2</b></span></div>
+<p class="lead">依据课堂手写笔记逐课整理的讲义，共 43 课：按上课日期编号，内容与原笔记一致，并按课本结构归入七章。每课一册、独立成篇，不设目录。</p>
+<div class="meta"><span><b>43</b> 课讲义</span><span><b>140</b> 页</span><span><b>7</b> 章</span><span><b>9.7–12.28</b></span></div>
 </div>
 
 <div class="tl">
 <div><b>9.7</b><span>第一章 · 实数与数列的极限</span></div>
 <div><b>9.21</b><span>第二章 · 函数的极限与连续性</span></div>
 <div><b>10.12</b><span>第三章 · 单变量函数的微分学</span></div>
+<div><b>11.4</b><span>第四章 · 不定积分</span></div>
+<div><b>11.13</b><span>第五章 · 定积分及其应用</span></div>
+<div><b>11.30</b><span>第六章 · 常微分方程</span></div>
+<div><b>12.7</b><span>第七章 · 无穷级数</span></div>
 </div>
+
+<div class="all"><a class="act" href="lessons/ma-all-140p.pdf">全学期合订本 PDF</a><span class="nm">全 43 课 · 140 页</span></div>
 
 <div class="term"><span class="lbl">I</span><b class="nm">第一章 · 实数与数列的极限</b><span class="r">9.7–9.20 · 6 课 · 24 页</span></div>
 
@@ -77,9 +84,44 @@
 <div class="lec"><div class="mon"><b>19</b><span>10·28</span></div><div class="tt"><b>Taylor 公式与两种余项</b><span>3 页</span></div><a class="act" href="lessons/ma-19-2026-10-28.pdf">PDF</a></div>
 <div class="lec"><div class="mon"><b>20</b><span>11·02</span></div><div class="tt"><b>Taylor 公式的应用</b><span>4 页</span></div><a class="act" href="lessons/ma-20-2026-11-02.pdf">PDF</a></div>
 
-<h2>关于本课程</h2>
-<p>讲义以课堂手写笔记的原始顺序为主线，共整理出 20 课（第 1–20 课，9 月 7 日–11 月 2 日），按课本结构归入三章。每课独立成篇。原稿的笔误与记号不一致处已在正文中改正，整理者补写的证明与说明放在灰色「补充／订正」框中，可与原笔记对照阅读。</p>
-<p>上半学期的笔记到 Taylor 公式的应用为止；下半学期的积分等内容待到下半学期再单独整理成册。</p>
+<div class="term"><span class="lbl">IV</span><b class="nm">第四章 · 不定积分</b><span class="r">11.4–11.11 · 4 课 · 17 页</span></div>
+
+<div class="lec"><div class="mon"><b>21</b><span>11·04</span></div><div class="tt"><b>递推数列极限、一致连续性与不定积分初步</b><span>4 页</span></div><a class="act" href="lessons/ma-21-2026-11-04.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>22</b><span>11·06</span></div><div class="tt"><b>换元积分法与分部积分法</b><span>4 页</span></div><a class="act" href="lessons/ma-22-2026-11-06.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>23</b><span>11·09</span></div><div class="tt"><b>分部积分法：降次、循环与递推</b><span>4 页</span></div><a class="act" href="lessons/ma-23-2026-11-09.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>24</b><span>11·11</span></div><div class="tt"><b>有理函数积分与三角有理式</b><span>5 页</span></div><a class="act" href="lessons/ma-24-2026-11-11.pdf">PDF</a></div>
+
+<div class="term"><span class="lbl">V</span><b class="nm">第五章 · 定积分及其应用</b><span class="r">11.13–11.27 · 6 课 · 17 页</span></div>
+
+<div class="lec"><div class="mon"><b>25</b><span>11·13</span></div><div class="tt"><b>定积分的定义与可积函数类</b><span>3 页</span></div><a class="act" href="lessons/ma-25-2026-11-13.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>26</b><span>11·16</span></div><div class="tt"><b>变上限积分与牛顿–莱布尼茨公式</b><span>3 页</span></div><a class="act" href="lessons/ma-26-2026-11-16.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>27</b><span>11·18</span></div><div class="tt"><b>定积分的计算</b><span>3 页</span></div><a class="act" href="lessons/ma-27-2026-11-18.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>28</b><span>11·20</span></div><div class="tt"><b>Taylor 公式的余项与积分不等式</b><span>3 页</span></div><a class="act" href="lessons/ma-28-2026-11-20.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>29</b><span>11·23</span></div><div class="tt"><b>定积分的应用（一）：微元法与弧长</b><span>2 页</span></div><a class="act" href="lessons/ma-29-2026-11-23.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>30</b><span>11·25</span></div><div class="tt"><b>定积分的应用（二）：面积、体积与反常积分</b><span>3 页</span></div><a class="act" href="lessons/ma-30-2026-11-25.pdf">PDF</a></div>
+
+<div class="term"><span class="lbl">VI</span><b class="nm">第六章 · 常微分方程</b><span class="r">11.30–12.4 · 3 课 · 7 页</span></div>
+
+<div class="lec"><div class="mon"><b>31</b><span>11·30</span></div><div class="tt"><b>一阶微分方程</b><span>3 页</span></div><a class="act" href="lessons/ma-31-2026-11-30.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>32</b><span>12·02</span></div><div class="tt"><b>可化齐次方程、积分方程与可降阶方程</b><span>2 页</span></div><a class="act" href="lessons/ma-32-2026-12-02.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>33</b><span>12·04</span></div><div class="tt"><b>微分方程的几何应用与常数变易法</b><span>2 页</span></div><a class="act" href="lessons/ma-33-2026-12-04.pdf">PDF</a></div>
+
+<div class="term"><span class="lbl">VII</span><b class="nm">第七章 · 无穷级数</b><span class="r">12.7–12.28 · 10 课 · 23 页</span></div>
+
+<div class="lec"><div class="mon"><b>34</b><span>12·07</span></div><div class="tt"><b>常系数线性方程与级数的概念</b><span>2 页</span></div><a class="act" href="lessons/ma-34-2026-12-07.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>35</b><span>12·09</span></div><div class="tt"><b>正项级数的敛散性判别</b><span>2 页</span></div><a class="act" href="lessons/ma-35-2026-12-09.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>36</b><span>12·11</span></div><div class="tt"><b>正项级数例题</b><span>3 页</span></div><a class="act" href="lessons/ma-36-2026-12-11.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>37</b><span>12·14</span></div><div class="tt"><b>交错级数与任意项级数</b><span>2 页</span></div><a class="act" href="lessons/ma-37-2026-12-14.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>38</b><span>12·16</span></div><div class="tt"><b>级数的乘法与函数项级数</b><span>2 页</span></div><a class="act" href="lessons/ma-38-2026-12-16.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>39</b><span>12·18</span></div><div class="tt"><b>一致收敛的判别法</b><span>3 页</span></div><a class="act" href="lessons/ma-39-2026-12-18.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>40</b><span>12·21</span></div><div class="tt"><b>一致收敛级数的性质</b><span>2 页</span></div><a class="act" href="lessons/ma-40-2026-12-21.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>41</b><span>12·23</span></div><div class="tt"><b>幂级数的收敛半径</b><span>2 页</span></div><a class="act" href="lessons/ma-41-2026-12-23.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>42</b><span>12·25</span></div><div class="tt"><b>幂级数求和与函数展开</b><span>2 页</span></div><a class="act" href="lessons/ma-42-2026-12-25.pdf">PDF</a></div>
+<div class="lec"><div class="mon"><b>43</b><span>12·28</span></div><div class="tt"><b>Taylor 展开的应用与 Stirling 公式</b><span>2 页</span></div><a class="act" href="lessons/ma-43-2026-12-28.pdf">PDF</a></div>
+
+<div class="sub"><h2>关于本课程</h2>
+<p>讲义以课堂手写笔记的原始顺序为主线，共整理出 43 课（第 1–43 课，9 月 7 日–12 月 28 日），按课本结构归入七章。每课独立成篇。原稿的笔误与记号不一致处已在正文中改正，整理者补写的证明与说明放在灰色「补充／订正」框中，可与原笔记对照阅读。</p>
+<p>上半学期（第 1–20 课，9 月 7 日–11 月 2 日）到 Taylor 公式的应用为止；下半学期（第 21–43 课，11 月 4 日–12 月 28 日）讲不定积分、定积分及其应用、微分方程与无穷级数。第 30 课为 11 月 25 日与 27 日两次课合为一讲。</p>
 <p class="fine">课程材料版权归任课教师所有，本页仅用于本课程的学习交流。</p></div>
 
 <footer class="site"><div>课程资源站 · heptagon18.github.io/resources/</div>
